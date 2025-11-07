@@ -1,0 +1,162 @@
+[
+    {
+        "id": "1",
+        "titulo": "El padrino",
+        "descripcion": "La saga de la familia mafiosa Corleone dirigida por Francis Ford Coppola.",
+        "imagen": "https://pics.filmaffinity.com/the_godfather-488102675-mmed.jpg",
+        "puntaje": 9.0,
+        "genero": "Crimen / Drama"
+    },
+    {
+        "id": "2",
+        "titulo": "El padrino II",
+        "descripcion": "Continuación de la historia de la familia Corleone centrada en la sucesión del poder.",
+        "imagen": "https://pics.filmaffinity.com/the_godfather_part_ii-617901053-mmed.jpg",
+        "puntaje": 8.9,
+        "genero": "Crimen / Drama"
+    },
+    {
+        "id": "3",
+        "titulo": "Doce hombres sin piedad",
+        "descripcion": "Un jurado debate la culpabilidad de un acusado en un caso aparentemente claro.",
+        "imagen": "https://pics.filmaffinity.com/12_angry_men-122099105-mmed.jpg",
+        "puntaje": 8.7,
+        "genero": "Drama / Judicial"
+    },
+    {
+        "id": "4",
+        "titulo": "La lista de Schindler",
+        "descripcion": "Un empresario salva vidas durante el Holocausto al emplear judíos en su fábrica.",
+        "imagen": "https://pics.filmaffinity.com/schindler_s_list-473662617-mmed.jpg",
+        "puntaje": 8.6,
+        "genero": "Drama / Histórico"
+    },
+    {
+        "id": "5",
+        "titulo": "El bueno, el feo y el malo",
+        "descripcion": "Western épico durante la Guerra Civil norteamericana, con duros enfrentamientos por un tesoro.",
+        "imagen": "https://pics.filmaffinity.com/il_buono_il_brutto_il_cattivo_aka_the_good_the_bad_and_the_ugly-589330734-mmed.jpg",
+        "puntaje": 8.6,
+        "genero": "Western"
+    },
+    {
+        "id": "6",
+        "titulo": "Cinema Paradiso",
+        "descripcion": "Relato nostálgico de un niño fascinado por el cine en un pequeño pueblo italiano.",
+        "imagen": "https://pics.filmaffinity.com/nuovo_cinema_paradiso-312728781-mmed.jpg",
+        "puntaje": 8.6,
+        "genero": "Drama / Romance"
+    },
+    {
+        "id": "7",
+        "titulo": "El mago de Oz",
+        "descripcion": "Una joven es transportada a un mundo mágico y busca regresar a casa.",
+        "imagen": "https://pics.filmaffinity.com/the_wizard_of_oz-385351250-mmed.jpg",
+        "puntaje": 8.5,
+        "genero": "Fantasía / Musical"
+    },
+    {
+        "id": "8",
+        "titulo": "Pulp Fiction",
+        "descripcion": "Historias entrelazadas de crimen en Los Ángeles, con un estilo narrativo no lineal.",
+        "imagen": "https://pics.filmaffinity.com/pulp_fiction-210382116-mmed.jpg",
+        "puntaje": 8.5,
+        "genero": "Crimen / Thriller"
+    },
+    {
+        "id": "9",
+        "titulo": "El caballero oscuro",
+        "descripcion": "Batman combate al Joker mientras enfrenta dilemas morales y caos en Gotham.",
+        "imagen": "https://pics.filmaffinity.com/the_dark_knight-102763119-mmed.jpg",
+        "puntaje": 8.5,
+        "genero": "Acción / Thriller"
+    },
+    {
+        "id": "10",
+        "titulo": "Forrest Gump",
+        "descripcion": "La vida de un hombre sencillo atraviesa momentos históricos de EE.UU. con mucha emoción.",
+        "imagen": "https://pics.filmaffinity.com/forrest_gump-212765827-mmed.jpg",
+        "puntaje": 8.4,
+        "genero": "Drama / Romance"
+    },
+    {
+        "id": "11",
+        "titulo": "Cadena perpetua",
+        "descripcion": "Un hombre injustamente encarcelado forja una amistad duradera mientras busca la libertad.",
+        "imagen": "https://pics.filmaffinity.com/the_shawshank_redemption-576140557-mmed.jpg",
+        "puntaje": 8.4,
+        "genero": "Drama / Crimen"
+    },
+    {
+        "id": "12",
+        "titulo": "El club de la lucha",
+        "descripcion": "Un oficinista y un vendedor de jabón forman un club clandestino de lucha con reglas estrictas.",
+        "imagen": "https://pics.filmaffinity.com/fight_club-320750671-mmed.jpg",
+        "puntaje": 8.4,
+        "genero": "Drama / Thriller"
+    },
+    {
+        "id": "13",
+        "titulo": "La vida es bella",
+        "descripcion": "Un padre usa su imaginación para proteger a su hijo del horror de un campo de concentración.",
+        "imagen": "https://pics.filmaffinity.com/la_vita_e_bella-646167341-mmed.jpg",
+        "puntaje": 8.4,
+        "genero": "Drama / Comedia"
+    },
+    {
+        "id": "14",
+        "titulo": "Uno de los nuestros",
+        "descripcion": "La historia real del ascenso y caída de un miembro de la mafia neoyorquina.",
+        "imagen": "https://pics.filmaffinity.com/goodfellas-343032101-mmed.jpg",
+        "puntaje": 8.3,
+        "genero": "Crimen / Drama"
+    },
+    {
+        "id": "15",
+        "titulo": "Parásitos",
+        "descripcion": "Una familia pobre se infiltra poco a poco en la vida de una familia rica de Seúl.",
+        "imagen": "https://pics.filmaffinity.com/gisaengchung-432616131-mmed.jpg",
+        "puntaje": 8.3,
+        "genero": "Drama / Thriller"
+    },
+    {
+        "id": "16",
+        "titulo": "El silencio de los corderos",
+        "descripcion": "Una joven agente del FBI busca la ayuda de un asesino encarcelado para atrapar a otro criminal.",
+        "imagen": "https://pics.filmaffinity.com/the_silence_of_the_lambs-767447992-mmed.jpg",
+        "puntaje": 8.3,
+        "genero": "Thriller / Crimen"
+    },
+    {
+        "id": "17",
+        "titulo": "Regreso al futuro",
+        "descripcion": "Un adolescente viaja accidentalmente al pasado y debe asegurarse de que sus padres se enamoren.",
+        "imagen": "https://pics.filmaffinity.com/back_to_the_future-100822308-mmed.jpg",
+        "puntaje": 8.3,
+        "genero": "Ciencia ficción / Aventura"
+    },
+    {
+        "id": "18",
+        "titulo": "Gladiador",
+        "descripcion": "Un general romano traicionado busca venganza como gladiador en la arena.",
+        "imagen": "https://pics.filmaffinity.com/gladiator-851958258-mmed.jpg",
+        "puntaje": 8.2,
+        "genero": "Acción / Drama"
+    },
+    {
+        "id": "19",
+        "titulo": "Titanic",
+        "descripcion": "Una historia de amor entre clases sociales a bordo del trágico RMS Titanic.",
+        "imagen": "https://pics.filmaffinity.com/titanic-321994924-mmed.jpg",
+        "puntaje": 8.2,
+        "genero": "Romance / Drama"
+    },
+    {
+        "id": "20",
+        "titulo": "El señor de los anillos: El retorno del rey",
+        "descripcion": "La batalla final por la Tierra Media culmina con la lucha entre el bien y el mal.",
+        "imagen": "https://pics.filmaffinity.com/the_lord_of_the_rings_the_return_of_the_king-178294596-mmed.jpg",
+        "puntaje": 8.2,
+        "genero": "Fantasía / Aventura"
+    }
+]
